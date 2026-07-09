@@ -18,7 +18,7 @@ Ich baue Shops, entwickle Plugins und migriere SW5→SW6 – oft als Subcontract
 
 - **FaqManager** — mein umsatzstärkstes Plugin, FAQ-Verwaltung mit Rich-Text und SEO-freundlichem Markup
 - **FutiCheckoutUpload** — Datei-Upload im Checkout, DSGVO-konform, konfigurierbare Validierung
-- Weitere Plugins → [store.shopware.com](https://store.shopware.com/en/search?search=fulltime-ecommerce)
+- Weitere Plugins → [store.shopware.com](https://store.shopware.com/en/extension-partners/fulltime-ecommerce)
 
 ---
 
@@ -53,8 +53,8 @@ Kein Shopify, kein WordPress/WooCommerce, kein reines Design.
 
 🌐 [fulltime-ecommerce.de](https://fulltime-ecommerce.de)
 💼 [LinkedIn](https://linkedin.com/in/fulltimeweimar)
-🏪 [Shopware Store Profil](https://store.shopware.com/en/search?search=fulltime-ecommerce)
-📧 patrick@fulltime-ecommerce.de
+🏪 [Shopware Store Profil](https://store.shopware.com/en/extension-partners/fulltime-ecommerce)
+📧 patrick.koenig@fulltime-ecommerce.de
 
 ---
 
